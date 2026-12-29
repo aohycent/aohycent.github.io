@@ -17,9 +17,43 @@ export const Brand = {
 		},{
 			attr:[{key:"name",value:"theme-color"},{key:"content",value:"#260026"}]
 		},{
-			attr:[{key:"name",value:"description"},{key:"content",value:"Programming, electrical &amp; electronics engineering, renewable energy and automotive technology solutions."}]
+			attr:[{key:"name",value:"description"},{key:"content",value:"Programming/I.T Services, Electrical &amp; Electronics Engineering Services, Renewable Energy And AutoElectronics Technician Solutions."}]
 		}
 	],
 	sectors:[
+		{
+			id: "HCIT",
+			name: "I.T Consultation",
+			details:"",
+			tag:"booking & reservation",
+			packages:[
+				"booking",
+				"reservation"
+			],
+			images:{
+				icon: "",
+				favicon:"",
+				banner:""
+			},
+			features:[
+				{
+					id: "webapp",
+					name:"Web Applications Development",
+					details:"Designing and developing of different types of web applications, improving/renovating already existing websites, improved user experience, optimised for search engines and crawlers",
+					tag:"booking",
+					packages:["booking"],
+					images:{
+						icon:"",
+						favicon:"",
+						banner:""
+					},
+					url:"#HCIT?m=webapp",
+					status:1
+				}
+			],
+			workflow:[],
+			url:"#HCIT",
+			status: 1
+		}
 	]
 }
