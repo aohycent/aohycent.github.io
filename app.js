@@ -10,11 +10,11 @@ const header=document.querySelector("head");
 
 const buildBrandMeta = async (m)=>{
 	try{
-		var meta = document.createElement("meta");
 		m.attr.forEach(tag=>{
+			var meta = document.createElement("meta");
 			meta.setAttribute(tag.key, tag.value);
+			header.appendChild(meta);
 		});
-		header.appendChild(meta);
 	}catch(error){
 		alert(error);
 	}
